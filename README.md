@@ -1,7 +1,5 @@
 # Moss Tasks API tests
 
-A small script that tests the Moss Tasks API. A task gives an AI agent a goal, and the agent works on it in a cloud browser. The script runs 5 tests, then writes what happened to `results/tasks.md`.
-
 ## Tests
 
 0. Free checks: a task that doesn't exist, and a wrong request
@@ -32,8 +30,6 @@ A small script that tests the Moss Tasks API. A task gives an AI agent a goal, a
    ```
    .\.venv\Scripts\python.exe tasks_test.py
    ```
-
-A full run takes a few minutes and costs about $0.30 in Moss credits.
 
 ## Results
 
